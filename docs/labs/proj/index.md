@@ -13,5 +13,6 @@
 ### New Deadline ### 
 
  **Sunday, 13 December, 2026**
+ 
  **Note:** Projects delivered before the new deadline will be rewarded 0.25 points per day early.
 
